@@ -11,3 +11,4 @@ refs below; the tests depend on them.
 | tag `draft-v9` | not a version; must be ignored by version listing |
 | branch `no-skills` | no `SKILL.md` at all |
 | branch `invalid-name` | the `v0.1.0` skills plus `skills/escape`, whose name tries to leave the link directory |
+| branch `dot-dirs` | the `v0.1.0` skills plus `.claude/skills/alpha` (same name) and `.agents/skills/dev-only`, contributor skills in dot-directories |
